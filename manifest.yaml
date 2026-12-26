@@ -64,7 +64,7 @@ sets:
       Umweltreizen (Habituation), zum Angewöhnen von Halsband, Geschirr und
       Leine, zu Angstphasen sowie zu Autofahren und ersten Ausflügen, plus
       eine abschließende Wiederholungslektion. Native multiple_choice
-      (Schema v1.6) plus matching, cloze, free_text, word_tiles und
+      plus matching, cloze, free_text, word_tiles und
       ext:al-speak-and-record.
     tags:
       - knowledge
