@@ -1,6 +1,6 @@
 {
   "repo": "astrapi69/alc-dog-training",
-  "generated": "2026-10-10T07:13:26Z",
+  "generated": "2026-12-26T10:50:49Z",
   "schema_version": "1.0",
   "sets": [
     {
@@ -30,7 +30,7 @@
     {
       "id": "welpen-spezial-from-de",
       "name": "Hundetraining Welpen-Spezial",
-      "description": "Vertiefung zum Welpenkurs (Teil 0): vier Lektionen zu Geräuschen und Umweltreizen (Habituation), zum Angewöhnen von Halsband, Geschirr und Leine, zu Angstphasen sowie zu Autofahren und ersten Ausflügen, plus eine abschließende Wiederholungslektion. Native multiple_choice (Schema v1.6) plus matching, cloze, free_text, word_tiles und ext:al-speak-and-record.",
+      "description": "Vertiefung zum Welpenkurs (Teil 0): vier Lektionen zu Geräuschen und Umweltreizen (Habituation), zum Angewöhnen von Halsband, Geschirr und Leine, zu Angstphasen sowie zu Autofahren und ersten Ausflügen, plus eine abschließende Wiederholungslektion. Native multiple_choice plus matching, cloze, free_text, word_tiles und ext:al-speak-and-record.",
       "source_language": "de",
       "target_language": "de",
       "level": "a1",
